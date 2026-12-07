@@ -19505,7 +19505,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "10uF"
 			(at 404.495 92.71 0)
 			(effects
 				(font
@@ -19540,7 +19540,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A225KO8NNNC"
+		(property "MPN" "GRM188R61A106ME69D"
 			(at 403.86 90.17 0)
 			(effects
 				(font
@@ -19549,7 +19549,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C23630"
+		(property "LCSC" "C90053"
 			(at 403.86 90.17 0)
 			(effects
 				(font
