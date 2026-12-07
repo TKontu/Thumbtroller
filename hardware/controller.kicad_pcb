@@ -14108,7 +14108,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "10uF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "10b1d714-55fa-4e9a-b9de-3022e4fe8782")
@@ -14145,7 +14145,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A225KO8NNNC"
+		(property "MPN" "GRM188R61A106ME69D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14158,7 +14158,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23630"
+		(property "LCSC" "C90053"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
